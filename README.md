@@ -217,6 +217,9 @@ LabInsight is an educational software project developed to demonstrate automated
 
 Project Owner and Developer of LabInsight.
 
+- **GitHub:** Visit My GitHub Profile --> https://github.com/DeekshaM24
+- **LinkedIn:** Connect with Me --> www.linkedin.com/in/deeksha-m-a43351343
+
 ## Conclusion
 
 LabInsight demonstrates how Python can be used to develop a modular application for laboratory report analysis, automated result classification, local data management, and historical report comparison.
